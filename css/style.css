@@ -593,3 +593,17 @@ a {
         gap: 40px;
     }
 }
+
+/* Brand Logos */
+.brand-logo {
+    max-height: 38px;
+    width: auto;
+    object-fit: contain;
+}
+
+.brand-logo-footer {
+    max-height: 48px;
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
